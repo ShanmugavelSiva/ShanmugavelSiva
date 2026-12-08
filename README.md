@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Hi 👋, I'm Shanmugavel S</h1>
 <h3 align="center">Aspiring Generative AI & LLM Developer</h3>
 

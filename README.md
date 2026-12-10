@@ -1,9 +1,8 @@
-<h1 align="center">Hi 👋, I'm Shanmugavel S</h1>
-<h3 align="center">Aspiring Generative AI & LLM Developer</h3>
+# \<h1 align="center">Hi 👋, I'm Shanmugavel S\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Enthusiast;Machine+Learning+%7C+NLP+%7C+AI+Automation;Building+AI-powered+Applications;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+\<h3 align="center">Aspiring Generative AI & LLM Developer\</h3>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLM+Enthusiast;Machine+Learning+%7C+NLP+%7C+AI+Automation;Building+AI-powered+Applications;Always+learning%2C+always+building+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=2E9EF7\&center=true\&vCenter=true\&width=600\&lines=Generative+AI+%26+LLM+Enthusiast;Machine+Learning+%7C+NLP+%7C+AI+Automation;Building+AI-powered+Applications;Always+learning%2C+always+building+%F0%9F%9A%80)" alt="Typing SVG" /> \</p>
 
 ---
 
@@ -13,7 +12,7 @@
 - 🤖 Passionate about **Generative AI, LLMs, NLP, and Agentic AI Automation**
 - 🌱 Currently exploring **Machine Learning, Data Science & Time-Series Analysis**
 - 💬 Ask me about **Python, LLM Applications, FastAPI, and AI Automation tools**
-- 📫 Reach me at **shanmugavels.6060@gmail.com**
+- 📫 Reach me at [**shanmugavels.6060@gmail.com**](mailto\:shanmugavels.6060@gmail.com)
 - 📍 Based in Vedasandur, Dindigul, Tamil Nadu, India
 
 ---
@@ -22,46 +21,46 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+\
+
 
 **Generative AI & Machine Learning**
 
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+
+
+\
+
 
 **Backend & Web Development**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+
+
+
+\
+
 
 **Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+
+\
+
 
 **AI Tools & Automation**
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+\
+
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+
+
+\
+
 
 ---
 
@@ -107,29 +106,23 @@ Database-driven task management application with CRUD operations for adding, upd
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShanmugavelSiva&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=ShanmugavelSiva&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
-</p>
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=ShanmugavelSiva&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=ShanmugavelSiva\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" height="165" />   \<img src="[https://streak-stats.demolab.com?user=ShanmugavelSiva&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShanmugavelSiva\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" height="165" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShanmugavelSiva&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=ShanmugavelSiva&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=ShanmugavelSiva\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
 ---
 
 ## 📫 Connect with Me
 
-<p align="left">
-  <a href="mailto:shanmugavels.6060@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ShanmugavelSiva">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+\<p align="left">
+&#x20; \<a href="mailto\:shanmugavels.6060\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/ShanmugavelSiva](https://github.com/ShanmugavelSiva)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <i>⭐ Open to internships and opportunities in Generative AI, LLMs, and AI Automation!</i>
-</p>
-```
+\<p align="center">
+&#x20; \<i>⭐ Open to internships and opportunities in Generative AI, LLMs, and AI Automation!\</i>
+\</p>

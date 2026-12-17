@@ -1,134 +1,72 @@
-<h1 align="center">Hi 👋, I'm Shanmugavel S</h1>
-<h3 align="center">Aspiring Generative AI &amp; LLM Developer</h3>
+# Hi, I'm Shanmugavel S 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1000&amp;color=2E9EF7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Generative+AI+%26+LLM+Enthusiast;Machine+Learning+%7C+NLP+%7C+AI+Automation;Building+AI-powered+Applications;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+### Aspiring AI Engineer
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Aspiring+AI+Engineer;Building+AI-Powered+Applications;Exploring+RAG+%26+Local+LLMs;Passionate+About+AI+Innovation)
+
+Building practical AI applications with Python, RAG, Local LLMs, and modern web technologies.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 IT student at **Kongu Engineering College** (2024–2028)
-- 🤖 Passionate about **Generative AI, LLMs, NLP, and Agentic AI Automation**
-- 🌱 Currently exploring **Machine Learning, Data Science &amp; Time-Series Analysis**
-- 💬 Ask me about **Python, LLM Applications, FastAPI, and AI Automation tools**
-- 📫 Reach me at **[shanmugavels.6060@gmail.com](mailto:shanmugavels.6060@gmail.com)**
-- 📍 Based in Vedasandur, Dindigul, Tamil Nadu, India
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Generative AI &amp; Machine Learning**
-
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Backend &amp; Web Development**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**AI Tools &amp; Automation**
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
+- 🎓 IT Student at Kongu Engineering College
+- 🤖 Interested in Generative AI, LLMs, RAG, and AI Automation
+- 💻 Passionate about building real-world AI applications
+- 🌱 Continuously learning and improving my development skills
+- 🚀 Open to internships and opportunities in AI/ML and software development
 
 ## 🧠 Featured Projects
 
-### 🚀 [VivaMind AI](https://github.com/ShanmugavelSiva/VivaMind-AI)
+### 🚀 VivaMind AI
 
-AI-powered project review and interactive viva practice platform. Upload PDF or PPTX project documents, receive AI-generated project insights, practice viva questions, and get feedback on answers.
+AI-powered project review and interactive viva preparation platform.
 
-`React` `Vite` `FastAPI` `Python` `Google Gemini` `SQLite`
+- PDF/PPTX analysis and project-specific viva questions
+- RAG pipeline using ChromaDB and Qwen embeddings
+- Local LLM integration using Ollama and Qwen3.5
+- Voice-assisted practice and PDF report generation
 
-### 🪞 Mental Wellness Mirror
+**Tech:** React, Vite, FastAPI, Python, Ollama, ChromaDB
 
-AI-powered wellness application that analyzes user emotions and delivers personalized affirmations based on mood, with mood tracking, breathing exercises, relaxing games, and music recommendations.
+🔗 [GitHub Repository](https://github.com/ShanmugavelSiva/VivaMind-AI)
 
-`Python` `HTML` `CSS` `JavaScript` `NLP` `LLM`
+### 🛡️ FactShield AI
 
-### 💰 FinPulse – Personal Finance &amp; Expense Analytics Dashboard
+Fake news detection system using Natural Language Processing and Machine Learning.
 
-Finance analytics dashboard that processes monthly bank statement CSVs, categorizes transactions, and visualizes income, expenses, savings rate, and spending trends.
+**Tech:** Python, Pandas, Scikit-learn, TF-IDF, Logistic Regression
 
-`Streamlit` `Python` `Pandas` `Plotly` `SQLite`
+🔗 [GitHub Repository](https://github.com/ShanmugavelSiva/FactShield-AI)
 
-### ✅ To-Do List Management System
+### 💰 FinPulse
 
-Database-driven task management application with CRUD operations for adding, updating, deleting, and tracking daily tasks.
+Personal finance dashboard for analyzing transactions, income, expenses, and spending trends.
 
-`Java` `JDBC` `MySQL`
+**Tech:** Python, Streamlit, Pandas, Plotly, SQLite
 
----
-
-## 🏆 Certifications
-
-- IBM Generative AI
-- Front-End Web Developer – Infosys Springboard
-
-## 🎯 Achievements
-
-- 🏅 Participated in National Level Hackathon – **DataXcape**
-- 🏅 Participated in National Level Hackathon – **Cicada**
+🔗 [GitHub Repository](https://github.com/ShanmugavelSiva/FinPulse-DataAnalyst)
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ShanmugavelSiva&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=ShanmugavelSiva&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" height="165" />
-</p>
+**Languages:** Python, Java, JavaScript
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShanmugavelSiva&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" />
-</p>
+**AI/ML:** Generative AI, LLMs, RAG, NLP, Scikit-learn
+
+**Development:** React, FastAPI, Vite, Streamlit
+
+**Tools & Databases:** Ollama, ChromaDB, SQLite, Git, GitHub
 
 ---
 
-## 📫 Connect with Me
+## 🤝 Connect With Me
 
-<p align="left">
-  <a href="mailto:shanmugavels.6060@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ShanmugavelSiva">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
-</p>
+📧 [Email](mailto:shanmugavels.6060@gmail.com)
 
-<p align="center">
-  <i>⭐ Open to internships and opportunities in Generative AI, LLMs, and AI Automation!</i>
-</p>
+💻 [GitHub](https://github.com/ShanmugavelSiva)
+
+🔗 [LinkedIn](https://www.linkedin.com/in/shanmugavel-siva-28647635a/)
+
+⭐ Always learning. Always building. Always improving.
